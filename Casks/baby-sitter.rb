@@ -1,6 +1,6 @@
 cask "baby-sitter" do
-  version "0.2.0"
-  sha256 "22b9f5fab76cc58d66dd23371edf621996a4cc8b8cb9060adb3a76b9926e9427"
+  version "0.2.1"
+  sha256 "2160b95b3ac67335cee8c8d220842e4c89312365402b6b21fd8a169a7809361c"
 
   url "https://github.com/vikrrantshah/baby-sitter/releases/download/v#{version}/Baby-Sitter-#{version}.dmg"
   name "Baby Sitter"
