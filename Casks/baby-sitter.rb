@@ -7,8 +7,8 @@ cask "baby-sitter" do
   desc "Babysits GitHub pull requests until they merge"
   homepage "https://github.com/vikrrantshah/baby-sitter"
 
-  depends_on :macos
   depends_on formula: "gh"
+  depends_on :macos
 
   app "Baby Sitter.app"
   binary "#{appdir}/Baby Sitter.app/Contents/MacOS/baby-sitter"
