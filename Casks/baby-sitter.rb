@@ -1,12 +1,13 @@
 cask "baby-sitter" do
-  version "0.1.0"
-  sha256 "2893e09dfcfb5bbb9d9d7b932a4d6ff39191fbd085479b3c5d3c61d042fcc325"
+  version "0.2.0"
+  sha256 "22b9f5fab76cc58d66dd23371edf621996a4cc8b8cb9060adb3a76b9926e9427"
 
   url "https://github.com/vikrrantshah/baby-sitter/releases/download/v#{version}/Baby-Sitter-#{version}.dmg"
   name "Baby Sitter"
   desc "Babysits GitHub pull requests until they merge"
   homepage "https://github.com/vikrrantshah/baby-sitter"
 
+  auto_updates true
   depends_on formula: "gh"
   depends_on :macos
 
